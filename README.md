@@ -57,7 +57,7 @@
   </tr>
 </table>
 
-<sub><strong>Also built:</strong> <a href="https://github.com/ArtoriaSeiba/bypan-portfolio"><strong>bypan-portfolio</strong></a> — Retro 8-bit freelance studio portfolio deployed on Cloudflare Workers (<a href="https://bypan.my">bypan.my</a>) &nbsp;·&nbsp; <a href="https://github.com/ArtoriaSeiba/zakat-calculator"><strong>zakat-calculator</strong></a> — Native Android Zakat &amp; Nisab calculator (<code>Java</code> <code>Android Studio</code>) &nbsp;·&nbsp; <a href="https://github.com/ArtoriaSeiba/money-tracker-security-audit"><strong>money-tracker-security-audit</strong></a> — OWASP ZAP 2.17.0 audit &amp; PHP/MySQL hardening case study.</sub>
+<sub><strong>Also built:</strong> <a href="https://github.com/ArtoriaSeiba/bypan-portfolio"><strong>bypan-portfolio</strong></a> — Retro 8-bit freelance studio portfolio deployed on Cloudflare Workers (<a href="https://bypan.my">bypan.my</a>) &nbsp;·&nbsp; <a href="https://github.com/ArtoriaSeiba/zakat-calculator"><strong>zakat-calculator</strong></a> — Native Android Zakat &amp; Nisab calculator (<code>Java</code> <code>Android Studio</code>) &nbsp;·&nbsp; <a href="https://github.com/ArtoriaSeiba/money-tracker-security-audit"><strong>money-tracker-security-audit</strong></a> — OWASP ZAP 2.17.0 audit &amp; PHP/MySQL hardening case study &nbsp;·&nbsp; <a href="https://github.com/ArtoriaSeiba/teamwear-network-architecture"><strong>teamwear-network-architecture</strong></a> — 8-VLAN multi-site enterprise network blueprint (10G OM4, IPsec/WireGuard, Dual-WAN).</sub>
 
 <br/><br/>
 
